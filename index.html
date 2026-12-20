@@ -173,6 +173,20 @@
       .scope-list { grid-template-columns: 1fr; }
     }
 
+    /* Call for Papers Box */
+    .cfp-box {
+      background: #fdf6f6;
+      border: 1px solid #e6c5c9;
+      border-left: 4px solid var(--accent);
+      padding: 1.1rem;
+      border-radius: 3px;
+      margin-top: 0.5rem;
+    }
+    .cfp-box h3 {
+      margin-top: 0;
+      color: var(--accent);
+    }
+
     /* Editorial Grid */
     .ed-role {
       background: #f9fafb;
@@ -186,43 +200,18 @@
       color: var(--primary);
     }
 
-    /* Article Item */
-    .article {
-      padding: 1.1rem 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .article:last-child { border-bottom: none; padding-bottom: 0; }
-    .article-title {
-      font-size: 1.12rem;
-      font-weight: bold;
-      color: var(--primary);
-      display: block;
-      margin-bottom: 0.3rem;
-    }
-    .article-meta {
-      font-family: system-ui, -apple-system, sans-serif;
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-bottom: 0.6rem;
-    }
     .btn {
       display: inline-block;
       font-family: system-ui, -apple-system, sans-serif;
-      font-size: 0.8rem;
+      font-size: 0.85rem;
       font-weight: 600;
-      padding: 0.38rem 0.8rem;
+      padding: 0.45rem 0.95rem;
       border-radius: 3px;
       background: var(--primary);
       color: #fff;
-      margin-right: 0.45rem;
+      margin-top: 0.4rem;
     }
     .btn:hover { background: #122138; text-decoration: none; }
-    .btn-outline {
-      background: transparent;
-      color: var(--primary);
-      border: 1px solid var(--primary);
-    }
-    .btn-outline:hover { background: #eef3f9; }
 
     /* Sidebar */
     .badge {
@@ -283,7 +272,7 @@
   <nav>
     <div class="container">
       <a href="#about">Aim &amp; Scope</a>
-      <a href="#current-issue">Current Issue</a>
+      <a href="#cfp">Call for Papers</a>
       <a href="#archives">Archives</a>
       <a href="#editorial-board">Editorial Board</a>
       <a href="#guidelines">Author Guidelines</a>
@@ -313,129 +302,18 @@
         </ul>
       </section>
 
-      <section id="current-issue" class="card">
-        <h2>Current Issue</h2>
-
-        <article class="article">
-          <a href="articles/article-01.pdf" class="article-title">1. [Title of Research Article 1]</a>
-          <div class="article-meta">
-            <strong>Author(s):</strong> [Author Name, Institutional Affiliation] &nbsp;|&nbsp; <strong>Pages:</strong> 1–14
-          </div>
-          <a href="articles/article-01.pdf" class="btn">Download PDF</a>
-          <a href="#cite-1" class="btn btn-outline">Abstract &amp; Citation</a>
-        </article>
-
-        <article class="article">
-          <a href="articles/article-02.pdf" class="article-title">2. [Title of Research Article 2]</a>
-          <div class="article-meta">
-            <strong>Author(s):</strong> [Author Name, Institutional Affiliation] &nbsp;|&nbsp; <strong>Pages:</strong> 15–29
-          </div>
-          <a href="articles/article-02.pdf" class="btn">Download PDF</a>
-          <a href="#cite-2" class="btn btn-outline">Abstract &amp; Citation</a>
-        </article>
-      </section>
-
-      <section id="editorial-board" class="card">
-        <h2>Editorial Board</h2>
-
-        <h3>Editor-in-Chief</h3>
-        <div class="ed-role">
-          <strong>Dr. Valiur Rahaman</strong>
+      <section id="cfp" class="card">
+        <h2>Call for Papers: Upcoming Issue</h2>
+        <div class="cfp-box">
+          <h3>Submissions Now Open (ISSN: 2278-4810)</h3>
+          <p>
+            <strong>Avant Garde Responses</strong> invites original, unpublished research papers, theoretical essays, and book reviews in <strong>Literary Theory &amp; Criticism</strong> and <strong>Digital Humanities</strong> for its upcoming bi-annual issue.
+          </p>
+          <p>
+            <strong>Submission Requirements:</strong> Send your anonymized manuscript (.doc/.docx) formatted in MLA 9th or APA 7th Edition along with a 200–250 word abstract, 5 keywords, and a separate title page containing author details and institutional affiliation.
+          </p>
+          <p>
+            <strong>Publication Fee (APC):</strong> ₹0 (Diamond Open Access — No submission or publication charges).
+          </p>
+          <a href="#guidelines" class="btn">View Author Guidelines</a>
         </div>
-
-        <h3>Executive Editorial Team</h3>
-        <div class="ed-role">
-          <strong>Executive Editor:</strong> Prof. Ajay Kumar Chaubey (Deen Dayal Upadhyaya Gorakhpur University, Gorakhpur)
-        </div>
-        <div class="ed-role">
-          <strong>Executive Co-Editor:</strong> Aditya Singh
-        </div>
-
-        <h3>Editorial Board Members</h3>
-        <ul class="clean">
-          <li><strong>Dr. Vishnu Gupta</strong> — Bareilly College, Bareilly, Uttar Pradesh</li>
-          <li><strong>Dr. Najmul Hussain</strong> — DAV Post Graduate College, Varanasi, Uttar Pradesh</li>
-          <li><strong>Dr. Janmjey Tiwari</strong></li>
-        </ul>
-
-        <h3>Design &amp; Production</h3>
-        <ul class="clean">
-          <li><strong>Design:</strong> Darshis Khan</li>
-          <li><strong>Offset:</strong> Darshis</li>
-        </ul>
-      </section>
-
-      <section id="policies" class="card">
-        <h2>Peer Review, Ethics &amp; Open Access Policy</h2>
-        <h3>Double-Blind Peer Review Process</h3>
-        <p>
-          All submitted manuscripts undergo initial editorial screening for theoretical rigor and scope alignment, followed by double-blind peer review by at least two independent subject experts. Both author and reviewer identities remain concealed throughout the evaluation process (typical turnaround: 4–6 weeks).
-        </p>
-
-        <h3>Plagiarism &amp; AI Ethics Policy</h3>
-        <p>
-          <em>Avant Garde Responses</em> maintains zero tolerance for plagiarism and data fabrication in alignment with COPE guidelines. Manuscripts must exhibit less than 10% similarity (excluding bibliography and quoted primary texts). Undisclosed AI-generated writing is strictly prohibited.
-        </p>
-
-        <h3>Open Access &amp; Copyright Policy</h3>
-        <p>
-          This is a <strong>Diamond Open Access</strong> journal: all articles are immediately and permanently free to read, download, and share under the <strong>Creative Commons Attribution 4.0 International License (CC BY 4.0)</strong>. Authors retain copyright of their work without paying Article Processing Charges (APCs).
-        </p>
-      </section>
-    </div>
-
-    <!-- Sidebar -->
-    <aside>
-      <div class="card">
-        <h2>Journal Snapshot</h2>
-        <span class="badge">ISSN: 2278-4810</span>
-        <span class="badge">Frequency: Bi-Annual</span>
-        <span class="badge">Review: Double-Blind</span>
-        <span class="badge">Access: Diamond OA</span>
-        <span class="badge">APC: ₹0 (Free)</span>
-        <span class="badge">License: CC BY 4.0</span>
-      </div>
-
-      <div id="guidelines" class="card">
-        <h2>Author Guidelines</h2>
-        <ul class="clean">
-          <li><strong>Frequency:</strong> Bi-Annual (2 Issues / Year)</li>
-          <li><strong>Word Count:</strong> 3,000 – 6,000 words (including abstract &amp; Works Cited)</li>
-          <li><strong>Citation Style:</strong> MLA 9th Edition (primary) or APA 7th Edition (for empirical Digital Humanities studies)</li>
-          <li><strong>Abstract &amp; Keywords:</strong> 200–250 words + 5 keywords</li>
-          <li><strong>Submit Manuscript:</strong> <a href="mailto:editor@avantgarderesponses.org">editor@avantgarderesponses.org</a></li>
-        </ul>
-      </div>
-
-      <div id="archives" class="card">
-        <h2>Archives</h2>
-        <ul class="clean">
-          <li><a href="#current-issue">Current Issue (ISSN: 2278-4810)</a></li>
-        </ul>
-      </div>
-
-      <div id="contact" class="card">
-        <h2>Publisher &amp; Contact</h2>
-        <p style="font-family: system-ui, -apple-system, sans-serif; font-size: 0.9rem;">
-          <strong>Manav Dew Trust</strong><br />
-          Village &amp; Post: Shahidgaon-Chandauli,<br />
-          Varanasi, Uttar Pradesh, India<br />
-          Email: <a href="mailto:editor@avantgarderesponses.org">editor@avantgarderesponses.org</a>
-        </p>
-      </div>
-    </aside>
-  </main>
-
-  <footer>
-    <div class="container">
-      <p>
-        <strong>Avant Garde Responses: An International Journal of Humanities and Social Sciences</strong> &nbsp;|&nbsp; ISSN: 2278-4810
-      </p>
-      <p>
-        Bi-Annual Journal of Literary Theory &amp; Criticism and Digital Humanities. Published by <strong>Manav Dew Trust</strong>, Village &amp; Post: Shahidgaon-Chandauli, Varanasi, Uttar Pradesh (INDIA). Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" style="color:#f0c6cb;" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>.
-      </p>
-    </div>
-  </footer>
-
-</body>
-</html>
